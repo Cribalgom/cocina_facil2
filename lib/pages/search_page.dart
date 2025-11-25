@@ -83,7 +83,7 @@ class _SearchPageState extends State<SearchPage> {
     // 2) Calculamos los resultados según el texto y la categoría actuales
     final results = _filter(recipes);
 
-    return Scaffold(
+    return Scaffold( //
       appBar: AppBar(title: const Text('Buscar')),
 
       // Estructura principal: barra de búsqueda + (EJ.4) filtro categoría + resultados
